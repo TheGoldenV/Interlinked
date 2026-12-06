@@ -41,7 +41,7 @@ A phone app with its own Android Auto screen ties it all together.
 
 ## From the car's bus to light and sound
 
-<p align="center"><img src="docs/img/data-flow.png" alt="Data flow: car CAN to broadcaster to ESP-NOW to the nodes, and BLE to the phone and Android Auto" width="100%"></p>
+<p align="center"><img src="docs/img/data-flow-v2.png" alt="Data flow: car CAN to broadcaster to ESP-NOW to the nodes, and BLE to the phone and Android Auto" width="100%"></p>
 
 The car bus is only ever **read**. Nothing in Interlinked transmits on the vehicle network.
 
